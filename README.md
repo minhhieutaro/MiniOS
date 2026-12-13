@@ -1,4 +1,4 @@
-# Simple OS Design
+# MiniOS
 
 A simplified Operating System simulator implemented in **C**, designed to explore fundamental operating system concepts, including process scheduling, CPU execution, memory management, paging, virtual memory, and address translation.
 
